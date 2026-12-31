@@ -1,0 +1,6 @@
+{
+  "name": "Portal Minha Salvador",
+  "description": "Portal de comunicação, notícias, divulgação e publicidade local de Salvador, Bahia. Conecte sua marca à audiência soteropolitana e anuncie pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
